@@ -261,12 +261,13 @@ For convenience, the main scripts are summarized below:
 
 If this repository is helpful for your research, please cite our work:
 
-```bibtex
-@inproceedings{dentmamba2026,
-  title     = {DentMamba: An Anatomy-Aware Global-Local Hybrid Network for Large-Scale Multi-Class Dental Disease Detection},
-  author    = {Zhang Kang and Zhuang Shaojie and Wei Guangshun and Zhou Yuanfeng},
-  booktitle = {},
-  year      = {2026}
+```@inproceedings{zhang2026dentmamba,
+  title={DentMamba: An Anatomy-Aware Global-Local Hybrid Network for Large-Scale Multi-class Dental Disease Detection},
+  author={Zhang, Kang and Zhuang, Shaojie and Wei, Guangshun and Zhou, Yuanfeng},
+  booktitle={International Conference on Medical Image Computing and Computer-Assisted Intervention},
+  pages={179--189},
+  year={2026},
+  organization={Springer}
 }
 ```
 
